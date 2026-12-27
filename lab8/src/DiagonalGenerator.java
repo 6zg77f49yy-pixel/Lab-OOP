@@ -1,0 +1,6 @@
+public class DiagonalGenerator implements IGenerator {
+    @Override public String getName() { return "Диагональная"; }
+    @Override public long getElement(int i, int j, int size) {
+        return i == j ? IGenerator.random() : 0;
+    }
+}
